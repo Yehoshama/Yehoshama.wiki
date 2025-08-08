@@ -19,7 +19,7 @@ I used to rely on external tools to manage my project roadmap. I won’t name th
 
 This reflection marks a turning point for me. I want to collaborate more. I want to engage with others. GitHub isn’t just a tool—it’s a community, a canvas, and a compass.
 
-{ ><((('> } Reflections ripple outward.
+{ ><((('> } — `If it helps you do it better, do it better`
 
 ---
 
