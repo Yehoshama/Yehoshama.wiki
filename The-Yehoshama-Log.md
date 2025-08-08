@@ -7,7 +7,7 @@ Welcome to my blog hub. This is where I collect and share thoughts across differ
 
 ## 🧠 Personal Reflections  
 A stream-of-consciousness space for moods, ideas, and mental wanderings.  
-👉 [View posts](https://github.com/Yehoshama/Yehoshama/wiki/Blog-Reflections)
+👉 [View posts](https://github.com/Yehoshama/Yehoshama/wiki/Personal-Reflections)
 
 ---
 
