@@ -14,3 +14,6 @@ They’re just truths I’ve found worth keeping.
 - { ><((('> } — Using tools isn’t cheating.
 - { ><((('> } — If it helps you do it better, do it better.
 - { ><((('> } — There are still things that can’t be bought, It’s just not for everyone anymore.
+- { ><((('> } — Don’t fix what’s not broken.
+- { ><((('> } — If it’s good enough, don’t break it.
+- { ><((('> } — Respecting others grants you respect.
