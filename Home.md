@@ -12,7 +12,7 @@ I believe in honesty and clarity, so I want readers to know that this is a colla
 
 ## ✨ Blog Categories
 
-### 🧠 Personal Reflections
+### 🧠 [Personal Reflections](https://github.com/Yehoshama/Yehoshama/wiki/Personal-Reflections)
 A stream-of-consciousness space for thoughts, moods, and mental wanderings.
 
 ## Coming soon…
