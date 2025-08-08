@@ -11,7 +11,7 @@ A stream-of-consciousness space for thoughts, moods, and mental wanderings.
 ### ₿ Crypto & Decentralized Ideas (planned)
 Exploring blockchain, crypto culture, and the philosophy behind decentralization.
 
-## 📈 Algorithmic Trading (planned)
+### 📈 Algorithmic Trading (planned)
 Notes, experiments, and strategies from my journey into algo trading.
 
 ## 🧭 What's Next?
