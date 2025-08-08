@@ -1,6 +1,6 @@
 🏠 Welcome to Yehoshama Wiki
 This is my personal digital garden—a place to plant ideas, reflect on life, and explore the edges of tech and creativity. It’s a blog for now, but it might evolve into something more.
----
+
 ## ✍️ Writing Workflow & Transparency
 
 Most of the raw text in this wiki is written by me—unedited, spontaneous, and imperfect.  
@@ -8,6 +8,7 @@ Then I use an AI to help rewrite and refine it, because frankly, it writes bette
 I believe in honesty and clarity, so I want readers to know that this is a collaborative process between human thought and machine expression.
 
 `{ ><((('> } — Using tools isn’t cheating`
+
 ---
 
 ## ✨ Blog Categories
