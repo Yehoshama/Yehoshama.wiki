@@ -17,3 +17,5 @@ They’re just truths I’ve found worth keeping.
 - { ><((('> } — Don’t fix what’s not broken.
 - { ><((('> } — If it’s good enough, don’t break it.
 - { ><((('> } — Respecting others grants you respect.
+- { ><((('> } No project grows larger than the quest to perfect a tiny feature.
+- { ><((('> } The smallest feature becomes the biggest project when you refuse to compromise.
