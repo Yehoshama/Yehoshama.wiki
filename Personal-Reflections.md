@@ -25,6 +25,26 @@ This reflection marks a turning point for me. I want to collaborate more. I want
 
 ---
 
+### 🧩 When a “Small Feature” Becomes a Journey
+
+Sometimes you chase a tiny idea — a small feature, a specific behavior, a detail you refuse to compromise on — and suddenly you’re learning entire fields you never planned to touch. It’s almost funny how quickly the original feature fades into the background while the path toward it becomes the real adventure.
+
+I started with something simple: exploring the idea of time‑delayed locks. A neat concept, a small mechanism, nothing too dramatic. But the deeper I went, the more the universe expanded. One question led to another, and before I knew it, I wasn’t just tweaking a feature — I was learning cryptography, designing custom RSA‑like algorithms, and diving into the theory behind secure computation.
+
+And then it spiraled further.
+
+To support the ideas forming in my head, I began sketching out a new database engine — something capable of powering a centralized ledger for ownership proofs, creation timestamps, and verifiable solutions to time‑lock puzzle challenges. What started as a curiosity became a full‑blown architectural exploration.
+
+It’s strange how often this happens in software:
+you set out to build a button, and you end up building a universe.
+
+But maybe that’s the beauty of it. The feature is just the spark. The real work — the real growth — happens in the detours, the rabbit holes, the unexpected disciplines you absorb along the way.
+
+{ ><((('> }   
+*No project grows larger than the quest to perfect a tiny feature.*
+
+---
+
 ## 🧰 Future Enhancements
 
 - Obsidian sync for local editing and graph view
