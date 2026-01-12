@@ -19,3 +19,4 @@ They’re just truths I’ve found worth keeping.
 - { ><((('> } — Respecting others grants you respect.
 - { ><((('> } No project grows larger than the quest to perfect a tiny feature.
 - { ><((('> } The smallest feature becomes the biggest project when you refuse to compromise.
+- { ><((('> } Even a baby step is much better than doing nothing.
